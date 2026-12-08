@@ -1,0 +1,26 @@
+CALENDARIO DE ADVIENTO 2026 — PAQUETE ACTUALIZADO
+
+ARCHIVOS
+- index.html: estructura de las escenas, libro y pergamino.
+- estilos.css: estilos, composición, puertas, pergaminos tridimensionales y efectos.
+- script.js: animaciones, 24 casillas, apertura y fuegos artificiales.
+- regalos.js: contenido editable de los días 8 al 31.
+- arbol-referencia.webp: referencia visual proporcionada.
+
+CAMBIOS DE ESTA REVISIÓN
+1. Se conserva sin modificaciones el generador del árbol y su animación (dos espirales, luces, destellos y estrella).
+2. Se reorganizan las 24 casillas: 12 por página, en márgenes laterales planificados para no cubrir el árbol central ni el mensaje principal. Las posiciones son explícitas, no aleatorias. Las casillas mantienen pequeñas variaciones de altura y giro.
+3. Los pergaminos ahora tienen capas de papel, sombra de canto, relieve, esquinas ornamentales, sello de cera, cinta y moño con volumen. Se mantienen cuatro variantes normales y una variante especial para los días 24 y 31.
+4. Al completar la apertura de la casilla 24 o 31, se inicia un espectáculo de fuegos artificiales de aproximadamente 30 segundos. Al volver a abrir el regalo ya abierto, no vuelve a dispararse el espectáculo.
+
+PARA SUBIRLO
+Subí estos archivos a la raíz de un repositorio NUEVO, manteniendo los nombres exactos. No hace falta crear carpetas.
+
+PARA EDITAR LOS REGALOS
+Abrí regalos.js y cambiá el título, tipo y contenido del día correspondiente. Los tipos disponibles en esta versión son text, image, video, audio y link.
+
+MODO DE PRUEBA
+En script.js, TEST_MODE está en true para permitir probar todos los días. Antes de compartir el calendario, cambiá TEST_MODE a false.
+
+NOTAS DE VERIFICACIÓN
+Se comprobó la sintaxis JavaScript, el parseo del HTML y que todos los IDs usados por JavaScript existan en index.html. La rutina del árbol se mantuvo intacta. No se pudo realizar una prueba interactiva completa en un navegador móvil; conviene revisar el resultado en GitHub Pages antes de compartirlo.
